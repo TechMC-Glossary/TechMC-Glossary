@@ -123,7 +123,7 @@ general,,,Collection,,Usually refers to a component that collects the item drops
 general,,,Comparator Update,,,,,比较器更新,,,,,,,,,,,,,,,,,
 general,CUD,,Comparator Update Detector (aka Tile Entity Update Detector),,"Refers to a comparator that will change its signal once it either receives a block or inventory update. It is based on the behavior inherent to comparators where they don't notice inventory changes when reading it through a solid block (including an inventory being moved away or put in place, like a composter being moved by a piston). The CUD will then change it's signal once it either receives a block or inventory update.",,,比较器更新检测器,检测比较器更新。,,,,,,,,,,,,,,,Detector de Updates de Tile Entities (Detector de Updates de Comparadores),
 general,,,Conversion,,,,,换算,,,,,,,,,,,,,,,,Conversión,
-general,,,Conveyor,,Usually refers to a contraption that conveys a block or entity.,,,传送带,传世方块或实体的装置。,,,,,,,,,,,,,,,Cinta transportadora,
+general,,,Conveyor,,Usually refers to a contraption that conveys a block or entity.,,,传送带,传送方块或实体的装置。,,,,,,,,,,,,,,,Cinta transportadora,
 general,,,Crafter,,,,,合成器/牛爷爷,,,,,,,,,,,,,,,,Crafter,
 general,,,Crosstalk,,A term used for when 2 tiled Slices are interfering with each other in any situation.,,,串线,指两个单片/线路的互相影响。,,,,,,,,,,,,,,,Crosstalk (Diafonía),
 general,cyc,,Cyclical,,,,,循环的,,,,,,,,,,,,,,,,Cíclico,
